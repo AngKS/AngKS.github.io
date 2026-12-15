@@ -1,3 +1,5 @@
-# Personal Portfolio Page
+# Personal portfolio
 
-I am using Github pages to host my personla portfolio website where i hope to host and add contents to share with everyone!!
+An earlier version of Kah Shin’s portfolio on GitHub Pages.
+
+Browse the [source](src/) and [public assets](public/), or visit [my current portfolio](https://thatasiandude.com).
